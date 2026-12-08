@@ -1,20 +1,5 @@
-# Teamspire – Support & Rechtliches
+# Coachly-Support (umgezogen)
 
-Öffentliche Webseite der App **Teamspire – Coach** (GitHub Pages), zweisprachig Deutsch/Englisch.
+Die Support-Webseite heißt jetzt **Teamspire-Support**: https://derjenso.github.io/Teamspire-Support/
 
-Adresse: **https://derjenso.github.io/Coachly-Support/**
-
-| Seite | Pfad |
-|---|---|
-| Support (Support-URL für App Store Connect) | `/` |
-| Datenschutzerklärung (Datenschutz-URL) | `/datenschutz/` (Englisch: `/privacy/`) |
-| Nutzungsbedingungen | `/nutzungsbedingungen/` (Englisch: `/terms/`) |
-| Impressum | `/impressum/` (Englisch: `/legal-notice/`) |
-
-Sprache: `?lang=de` oder `?lang=en`, sonst die Browsersprache.
-
-Die Seiten werden erzeugt, nicht von Hand bearbeitet: Die Rechtstexte kommen aus der App (`src/data/legal.ts` im Teamspire-Repo), damit App und Webseite denselben Stand haben. Generator: `coachly/support-seite/_werkzeug/build.cjs` in den Projektdateien.
-
-```bash
-node build.cjs <Teamspire>/src/data/legal.ts <Teamspire>/assets <dieser Ordner>
-```
+Dieses Repo enthält nur noch Weiterleitungen, damit alte Links (App Store Connect, E-Mails, geteilte Übungen) weiter funktionieren. Bitte nicht löschen.
